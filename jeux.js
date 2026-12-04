@@ -46,6 +46,9 @@ const CATEGORIES = [
   {
     titre: "Jeux Multijoueur",
     jeux: [
+      { nom: "Modern Warfare 2", desc: "Le jeu sur navigateur",
+        lien: "https://www.inxanitylabs.com/games/modern-warfare-2",
+        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5mtxoH9eBpPkKYEL1IwzVABTszwKatg_gBjxxQvLs4w&s=10" },
       { nom: "Steal a Brainrot", desc: "Martyrise des enfants de 3 ans",
         lien: "https://snowriderio.io/steal-a-brainrot",
         image: "https://static-content.rtbf.be/article/image/1920x1080/a/9/6/5cbdfd0dfa22a3fca7266376887f549b-1758199670.jpg" },
@@ -109,9 +112,6 @@ const CATEGORIES = [
       { nom: "Turbo-trails", desc: "Mariokart en multi",
         lien: "https://turbo-tails.vercel.app/",
         image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTZqVwIv8iz1Uc2sYKw8AlvZRHm-RAvk1D0dTs7Jjfeg&s" },
-      { nom: "Modern Warfare 2", desc: "Le jeu sur navigateur",
-        lien: "https://www.inxanitylabs.com/games/modern-warfare-2",
-        image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5mtxoH9eBpPkKYEL1IwzVABTszwKatg_gBjxxQvLs4w&s=10" },
     ],
   },
 
